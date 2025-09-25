@@ -12,15 +12,12 @@ Add this to your Claude Code MCP server configuration:
   "imbi": {
     "type": "stdio",
     "command": "uv",
-    "environment": {
-      "UV_PROJECT_ENVIRONMENT": "<path you cloned this repo to>"
+    "env": {
+      "IMBI_API_TOKEN": "your-access-token",
+      "IMBI_URL": "https://your-imbi-instance.com",
+      "UV_PROJECT": "<path you cloned this repo to>"
     },
-    "args": [
-      "run",
-      "imbi-mcp",
-      "--url", "https://your-imbi-instance.com",
-      "--api-token", "your-access-token"
-    ]
+    "args": ["run", "imbi-mcp"]
   }
 }
 ```
